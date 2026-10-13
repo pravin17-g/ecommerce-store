@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Bluetooth Headphones",
+    "category": "Electronics",
+    "price": 2499,
+    "description": "Over-ear wireless headphones with deep bass, 30-hour battery life and a built-in microphone.",
+    "image": "/images/wireless-headphones.jpg",
+    "stock": 40
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Band",
+    "category": "Electronics",
+    "price": 1799,
+    "description": "Water-resistant fitness band with heart-rate monitor, step counter and sleep tracking.",
+    "image": "/images/fitness-band.jpg",
+    "stock": 55
+  },
+  {
+    "id": 3,
+    "name": "Portable Power Bank 20000mAh",
+    "category": "Electronics",
+    "price": 1599,
+    "description": "High-capacity power bank with dual USB output and fast-charging support.",
+    "image": "/images/power-bank.jpg",
+    "stock": 70
+  },
+  {
+    "id": 4,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 1999,
+    "description": "Compact portable speaker with 360-degree sound and 12 hours of playback.",
+    "image": "/images/bluetooth-speaker.jpg",
+    "stock": 35
+  },
+  {
+    "id": 5,
+    "name": "Wireless Optical Mouse",
+    "category": "Electronics",
+    "price": 699,
+    "description": "Ergonomic 2.4GHz wireless mouse with adjustable DPI and silent clicks.",
+    "image": "/images/wireless-mouse.jpg",
+    "stock": 90
+  },
+  {
+    "id": 6,
+    "name": "Men's Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 599,
+    "description": "Soft 100% cotton crew-neck t-shirt with a relaxed everyday fit.",
+    "image": "/images/mens-tshirt.jpg",
+    "stock": 120
+  },
+  {
+    "id": 7,
+    "name": "Women's Floral Kurti",
+    "category": "Clothing",
+    "price": 899,
+    "description": "Lightweight printed kurti with three-quarter sleeves, ideal for daily wear.",
+    "image": "/images/womens-kurti.jpg",
+    "stock": 60
+  },
+  {
+    "id": 8,
+    "name": "Slim Fit Denim Jeans",
+    "category": "Clothing",
+    "price": 1499,
+    "description": "Stretch denim jeans with a slim fit and a classic five-pocket design.",
+    "image": "/images/denim-jeans.jpg",
+    "stock": 75
+  },
+  {
+    "id": 9,
+    "name": "Pullover Hoodie",
+    "category": "Clothing",
+    "price": 1299,
+    "description": "Warm fleece-lined hoodie with a kangaroo pocket and adjustable drawstring.",
+    "image": "/images/pullover-hoodie.jpg",
+    "stock": 50
+  },
+  {
+    "id": 10,
+    "name": "Cotton Formal Shirt",
+    "category": "Clothing",
+    "price": 999,
+    "description": "Full-sleeve cotton formal shirt with a wrinkle-resistant finish.",
+    "image": "/images/formal-shirt.jpg",
+    "stock": 65
+  },
+  {
+    "id": 11,
+    "name": "Non-Stick Cookware Set",
+    "category": "Home & Kitchen",
+    "price": 2799,
+    "description": "Three-piece non-stick cookware set with heat-resistant handles.",
+    "image": "/images/cookware-set.jpg",
+    "stock": 30
+  },
+  {
+    "id": 12,
+    "name": "Electric Kettle 1.5L",
+    "category": "Home & Kitchen",
+    "price": 1199,
+    "description": "Stainless steel electric kettle with auto shut-off and boil-dry protection.",
+    "image": "/images/electric-kettle.jpg",
+    "stock": 45
+  },
+  {
+    "id": 13,
+    "name": "Ceramic Dinner Plate Set",
+    "category": "Home & Kitchen",
+    "price": 1899,
+    "description": "Set of 12 microwave-safe ceramic plates and bowls with a matte finish.",
+    "image": "/images/dinner-set.jpg",
+    "stock": 25
+  },
+  {
+    "id": 14,
+    "name": "Mixer Grinder 750W",
+    "category": "Home & Kitchen",
+    "price": 3299,
+    "description": "Powerful 750W mixer grinder with three stainless steel jars.",
+    "image": "/images/mixer-grinder.jpg",
+    "stock": 20
+  },
+  {
+    "id": 15,
+    "name": "Insulated Water Bottle 1L",
+    "category": "Home & Kitchen",
+    "price": 799,
+    "description": "Double-wall vacuum bottle that keeps drinks cold for 24 hours or hot for 12.",
+    "image": "/images/water-bottle.jpg",
+    "stock": 100
+  },
+  {
+    "id": 16,
+    "name": "Atomic Habits",
+    "category": "Books",
+    "price": 499,
+    "description": "A practical guide to building good habits and breaking bad ones by James Clear.",
+    "image": "/images/atomic-habits.jpg",
+    "stock": 80
+  },
+  {
+    "id": 17,
+    "name": "The Alchemist",
+    "category": "Books",
+    "price": 299,
+    "description": "Paulo Coelho's novel about a shepherd's journey to follow his dreams.",
+    "image": "/images/the-alchemist.jpg",
+    "stock": 95
+  },
+  {
+    "id": 18,
+    "name": "Rich Dad Poor Dad",
+    "category": "Books",
+    "price": 399,
+    "description": "Robert Kiyosaki's personal finance classic on money, assets and investing.",
+    "image": "/images/rich-dad-poor-dad.jpg",
+    "stock": 85
+  },
+  {
+    "id": 19,
+    "name": "Wings of Fire",
+    "category": "Books",
+    "price": 350,
+    "description": "The autobiography of A.P.J. Abdul Kalam, written with Arun Tiwari.",
+    "image": "/images/wings-of-fire.jpg",
+    "stock": 70
+  },
+  {
+    "id": 20,
+    "name": "The Psychology of Money",
+    "category": "Books",
+    "price": 449,
+    "description": "Morgan Housel's insights into how people think about money and risk.",
+    "image": "/images/psychology-of-money.jpg",
+    "stock": 60
+  },
+  {
+    "id": 21,
+    "name": "Leather Bi-Fold Wallet",
+    "category": "Accessories",
+    "price": 799,
+    "description": "Genuine leather wallet with card slots, a coin pocket and a note compartment.",
+    "image": "/images/leather-wallet.jpg",
+    "stock": 80
+  },
+  {
+    "id": 22,
+    "name": "Polarized Sunglasses",
+    "category": "Accessories",
+    "price": 1199,
+    "description": "UV400 polarized sunglasses with a lightweight, durable frame.",
+    "image": "/images/sunglasses.jpg",
+    "stock": 45
+  },
+  {
+    "id": 23,
+    "name": "Canvas Backpack",
+    "category": "Accessories",
+    "price": 1399,
+    "description": "Water-resistant canvas backpack with a padded laptop compartment.",
+    "image": "/images/canvas-backpack.jpg",
+    "stock": 38
+  },
+  {
+    "id": 24,
+    "name": "Analog Wrist Watch",
+    "category": "Accessories",
+    "price": 1899,
+    "description": "Classic analog watch with a stainless steel case and a leather strap.",
+    "image": "/images/wrist-watch.jpg",
+    "stock": 28
+  },
+  {
+    "id": 25,
+    "name": "Woven Leather Belt",
+    "category": "Accessories",
+    "price": 649,
+    "description": "Adjustable woven leather belt with a brushed metal buckle.",
+    "image": "/images/leather-belt.jpg",
+    "stock": 66
+  }
+]

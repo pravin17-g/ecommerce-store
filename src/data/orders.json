@@ -1,0 +1,61 @@
+[
+  {
+    "id": "ORD-1001",
+    "customerName": "Priya Raman",
+    "customerEmail": "priya.raman@example.com",
+    "date": "2026-09-28",
+    "status": "Delivered",
+    "items": [
+      { "productId": 1, "name": "Wireless Bluetooth Headphones", "price": 2499, "quantity": 1 },
+      { "productId": 16, "name": "Atomic Habits", "price": 499, "quantity": 2 }
+    ],
+    "total": 3497
+  },
+  {
+    "id": "ORD-1002",
+    "customerName": "Arjun Menon",
+    "customerEmail": "arjun.menon@example.com",
+    "date": "2026-10-02",
+    "status": "Shipped",
+    "items": [
+      { "productId": 8, "name": "Slim Fit Denim Jeans", "price": 1499, "quantity": 1 },
+      { "productId": 21, "name": "Leather Bi-Fold Wallet", "price": 799, "quantity": 1 }
+    ],
+    "total": 2298
+  },
+  {
+    "id": "ORD-1003",
+    "customerName": "Divya Krishnan",
+    "customerEmail": "divya.krishnan@example.com",
+    "date": "2026-10-05",
+    "status": "Processing",
+    "items": [
+      { "productId": 14, "name": "Mixer Grinder 750W", "price": 3299, "quantity": 1 }
+    ],
+    "total": 3299
+  },
+  {
+    "id": "ORD-1004",
+    "customerName": "Karthik Subramanian",
+    "customerEmail": "karthik.s@example.com",
+    "date": "2026-10-08",
+    "status": "Pending",
+    "items": [
+      { "productId": 5, "name": "Wireless Optical Mouse", "price": 699, "quantity": 2 },
+      { "productId": 15, "name": "Insulated Water Bottle 1L", "price": 799, "quantity": 1 }
+    ],
+    "total": 2197
+  },
+  {
+    "id": "ORD-1005",
+    "customerName": "Meena Lakshmi",
+    "customerEmail": "meena.lakshmi@example.com",
+    "date": "2026-10-10",
+    "status": "Pending",
+    "items": [
+      { "productId": 7, "name": "Women's Floral Kurti", "price": 899, "quantity": 2 },
+      { "productId": 17, "name": "The Alchemist", "price": 299, "quantity": 1 }
+    ],
+    "total": 2097
+  }
+]
