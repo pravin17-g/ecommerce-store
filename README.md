@@ -239,8 +239,6 @@ To capture screenshots:
 
 To record a demo, use a screen recorder (for example Windows Game Bar with Win+G, or OBS Studio) and follow this path: browse and search, add to the cart, refresh to show the cart persists, log in as the seller, add and edit a product, check it in the storefront, then show the read-only orders.
 
-Demo recording: `[add your recording link here]`
-
 ## Submission Checklist
 
 | Status | Item | How to verify |
@@ -254,3 +252,5 @@ Demo recording: `[add your recording link here]`
 | ✅ | Demo recording or screenshots added to the repository | Images are in `screenshots/` and show on GitHub |
 | ✅ | Pushed to my own GitHub repository, pull request opened from a feature branch, merged by me, repository link submitted | The merged pull request shows on GitHub |
 ````
+
+[Demo recording] (https://drive.google.com/file/d/1BmUQtorU4UuXJEyZY0dqAYGKgXZO09hK/view?usp=drivesdk)
